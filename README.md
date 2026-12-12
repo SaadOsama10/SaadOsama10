@@ -171,7 +171,36 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" valign="top">
+      <h3>🌫️ <a href="https://github.com/SaadOsama10/ddpm-diffusion-mnist"><b>DDPM Diffusion from Scratch</b></a></h3>
+      <p>Denoising diffusion model with a time-conditioned U-Net (1.9M params) that turns pure noise into MNIST digits in 1,000 steps. Reproducible seeds, resumable checkpoints, trained weights included</p>
+      <img src="https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=7aa2f7" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/U--Net-1a1b27?style=flat-square" alt="U-Net" />
+      <img src="https://img.shields.io/badge/Generative%20AI-1a1b27?style=flat-square" alt="Generative AI" />
+      <br/><br/><a href="https://github.com/SaadOsama10/ddpm-diffusion-mnist"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
+      <a href="https://colab.research.google.com/github/SaadOsama10/ddpm-diffusion-mnist/blob/main/DDPM_MNIST.ipynb"><img src="https://img.shields.io/badge/Open_in_Colab-bb9af7?style=flat-square&logo=googlecolab&logoColor=1a1b27" alt="Open in Colab" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧥 <a href="https://github.com/SaadOsama10/dropout-cnn-fashion-mnist"><b>When Does Dropout Help a CNN?</b></a></h3>
+      <p>Controlled study of dropout rate and placement on Fashion-MNIST: 27 runs over 3 seeds show that light dropout before the dense layer helps, while dropout on conv layers causes underfitting</p>
+      <img src="https://img.shields.io/badge/Keras-1a1b27?style=flat-square&logo=keras&logoColor=7aa2f7" alt="Keras" />
+      <img src="https://img.shields.io/badge/TensorFlow-1a1b27?style=flat-square&logo=tensorflow&logoColor=7aa2f7" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/pandas-1a1b27?style=flat-square&logo=pandas&logoColor=7aa2f7" alt="pandas" />
+      <br/><br/><a href="https://github.com/SaadOsama10/dropout-cnn-fashion-mnist"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
+      <a href="https://colab.research.google.com/github/SaadOsama10/dropout-cnn-fashion-mnist/blob/main/Dropout_CNN_FashionMNIST.ipynb"><img src="https://img.shields.io/badge/Open_in_Colab-bb9af7?style=flat-square&logo=googlecolab&logoColor=1a1b27" alt="Open in Colab" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/SaadOsama10/morphui-student-portal"><b>MorphUI · Student Portal Redesign</b></a></h3>
+      <p>HCI redesign of the university student portal (OBS): 32 usability problems analysed, then a 20-screen EN/TR clickable prototype with full design traceability</p>
+      <img src="https://img.shields.io/badge/HTML5-1a1b27?style=flat-square&logo=html5&logoColor=7aa2f7" alt="HTML5" />
+      <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=7aa2f7" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/UX%20Design-1a1b27?style=flat-square" alt="UX Design" />
+      <br/><br/><a href="https://github.com/SaadOsama10/morphui-student-portal"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
+      <a href="https://saadosama10.github.io/morphui-student-portal/"><img src="https://img.shields.io/badge/Live_Demo-bb9af7?style=flat-square&logo=html5&logoColor=1a1b27" alt="Live Demo" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h3>💡 <a href="https://github.com/SaadOsama10/BirFikrimVar"><b>BirFikrimVar — Student Idea-Sharing Platform</b></a></h3>
       <p>Moderated idea-sharing site: multi-section posts with images, an Admin review queue, likes, saved posts and feedback, in English and Arabic (RTL). Ported from ASP.NET MVC 5 to ASP.NET Core 8; run it with one <code>docker compose up</code></p>
       <img src="https://img.shields.io/badge/C%23-1a1b27?style=flat-square&logo=csharp&logoColor=7aa2f7" alt="C#" />
@@ -185,52 +214,6 @@
 </table>
 
 <p align="center"><sub>More projects on the way — currently building <b>ELENCHUS</b> 🧠</sub></p>
-
----
-
-## 🧠 Deep Learning &amp; HCI
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🌫️ <a href="https://github.com/SaadOsama10/ddpm-diffusion-mnist"><b>DDPM Diffusion from Scratch</b></a></h3>
-      <p>Denoising diffusion model with a time-conditioned U-Net (1.9M params) that turns pure noise into MNIST digits in 1,000 steps. Reproducible seeds, resumable checkpoints, trained weights included</p>
-      <img src="https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=7aa2f7" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/U--Net-1a1b27?style=flat-square" alt="U-Net" />
-      <img src="https://img.shields.io/badge/Generative%20AI-1a1b27?style=flat-square" alt="Generative AI" />
-      <br/><br/><a href="https://github.com/SaadOsama10/ddpm-diffusion-mnist"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
-      <a href="https://colab.research.google.com/github/SaadOsama10/ddpm-diffusion-mnist/blob/main/DDPM_MNIST.ipynb"><img src="https://img.shields.io/badge/Open_in_Colab-bb9af7?style=flat-square&logo=googlecolab&logoColor=1a1b27" alt="Open in Colab" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🧥 <a href="https://github.com/SaadOsama10/dropout-cnn-fashion-mnist"><b>When Does Dropout Help a CNN?</b></a></h3>
-      <p>Controlled study of dropout rate and placement on Fashion-MNIST: 27 runs over 3 seeds show that light dropout before the dense layer helps, while dropout on conv layers causes underfitting</p>
-      <img src="https://img.shields.io/badge/Keras-1a1b27?style=flat-square&logo=keras&logoColor=7aa2f7" alt="Keras" />
-      <img src="https://img.shields.io/badge/TensorFlow-1a1b27?style=flat-square&logo=tensorflow&logoColor=7aa2f7" alt="TensorFlow" />
-      <img src="https://img.shields.io/badge/pandas-1a1b27?style=flat-square&logo=pandas&logoColor=7aa2f7" alt="pandas" />
-      <br/><br/><a href="https://github.com/SaadOsama10/dropout-cnn-fashion-mnist"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
-      <a href="https://colab.research.google.com/github/SaadOsama10/dropout-cnn-fashion-mnist/blob/main/Dropout_CNN_FashionMNIST.ipynb"><img src="https://img.shields.io/badge/Open_in_Colab-bb9af7?style=flat-square&logo=googlecolab&logoColor=1a1b27" alt="Open in Colab" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎓 <a href="https://github.com/SaadOsama10/morphui-student-portal"><b>MorphUI · Student Portal Redesign</b></a></h3>
-      <p>HCI redesign of the university student portal (OBS): 32 usability problems analysed, then a 20-screen EN/TR clickable prototype with full design traceability</p>
-      <img src="https://img.shields.io/badge/HTML5-1a1b27?style=flat-square&logo=html5&logoColor=7aa2f7" alt="HTML5" />
-      <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=7aa2f7" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/UX%20Design-1a1b27?style=flat-square" alt="UX Design" />
-      <br/><br/><a href="https://github.com/SaadOsama10/morphui-student-portal"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
-      <a href="https://saadosama10.github.io/morphui-student-portal/"><img src="https://img.shields.io/badge/Live_Demo-bb9af7?style=flat-square&logo=html5&logoColor=1a1b27" alt="Live Demo" /></a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cs,ts,js,html,css&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,dotnet,spring,supabase,postgres,mysql,sqlite&theme=dark" alt="Frameworks and databases" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,selenium,docker,aws,vercel,firebase,git,figma&theme=dark" alt="ML, tools and cloud" />
-</p>
 
 ---
 
