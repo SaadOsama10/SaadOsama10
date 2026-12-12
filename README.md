@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/SaadOsama10">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineering+%40+FSMVU+%C2%B7+Istanbul;Shipping+a+live+e-commerce+store;AI+publishing+pipelines+for+12+sites;Porting+.NET+Framework+to+ASP.NET+Core+8;Building+ELENCHUS%3A+Socratic+AI+code+review" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineering+%40+FSMVU+%C2%B7+Istanbul;Shipping+a+live+e-commerce+store;AI+publishing+pipelines+for+12+sites;Porting+.NET+Framework+to+ASP.NET+Core+8;Diffusion+models+%26+CNNs+from+scratch;Building+ELENCHUS%3A+Socratic+AI+code+review" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 4th-year **Software Engineering** student at **Fatih Sultan Mehmet Vakıf University**, Istanbul
-- 🛠️ I build **full-stack web apps, automation and AI pipelines, ML experiments, desktop apps and games**
+- 🛠️ I build **full-stack web apps, automation and AI pipelines, deep learning models, UX prototypes, desktop apps and games**
 - 🚀 Shipped: **[HATTAH](https://github.com/SaadOsama10/hattah-store)**, a live trilingual (AR/EN/TR) e-commerce store for a real Istanbul business. **[MEM Publisher](https://github.com/SaadOsama10/mem-publisher)**, an AI news-publishing pipeline running in production for 12 WordPress sites. **[KmaKimo](https://github.com/SaadOsama10/kmakimo-treasure-dive)**, a real-time multiplayer browser game. **[BirFikrimVar](https://github.com/SaadOsama10/BirFikrimVar)**, a moderated idea-sharing platform I ported from ASP.NET MVC 5 to ASP.NET Core 8 (Identity roles, EF Core, PostgreSQL, Docker, English/Arabic RTL)
 - 🔭 Now building **ELENCHUS**, my graduation project: a multi-agent Socratic AI code-review platform for programming education
 - 🌍 Languages: Arabic · English · Turkish
@@ -34,6 +34,7 @@
 | 🛍️ **Production full-stack** | HATTAH runs on Next.js 15 + Supabase + Vercel. RLS is on every table, writes are server-only, admin routes are checked in middleware and again in each Server Action, and login is rate-limited to 5 failures per IP per 15 minutes. |
 | 🤖 **AI automation in production** | MEM Publisher turns RSS into reviewed Arabic articles with GPT-4o-mini, then publishes through Selenium (Yoast / Rank Math, Classic / Gutenberg) from a Telegram bot on a DigitalOcean VPS. |
 | 📊 **ML with measured results** | The news opinion-vs-reporting classifier reaches **97.12%** accuracy (ROC-AUC 0.995) with a TF-IDF Linear SVM on 5,000 Guardian articles. A 1D CNN reaches 0.94. |
+| 🧠 **Deep learning** | Trained a DDPM diffusion model (time-conditioned U-Net, 1,000-step sampler) in PyTorch with reproducible, resumable runs, and co-built a 27-run, 3-seed dropout study on Fashion-MNIST that separates real gains from underfitting. |
 | 🧪 **QA leadership** | Test Manager for an **88-case** campaign on a Spring Boot + React system: 58 Selenium-automated functional tests, JMeter load tests and OWASP ZAP. 93.2% pass rate, 4 defects logged. |
 | 🧱 **.NET full-stack port** | BirFikrimVar moves an ASP.NET MVC 5 app to ASP.NET Core 8 with Identity, EF Core and PostgreSQL. It adds an Admin role for post moderation, antiforgery on all writes and content-checked image uploads, and ships as a Docker image with Playwright end-to-end checks. |
 | 🔐 **Security fixes** | In two course projects I hardened, I replaced string-built SQL with parameterized queries and added PBKDF2-HMAC-SHA256 hashing (600k iterations). |
@@ -184,6 +185,52 @@
 </table>
 
 <p align="center"><sub>More projects on the way — currently building <b>ELENCHUS</b> 🧠</sub></p>
+
+---
+
+## 🧠 Deep Learning &amp; HCI
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🌫️ <a href="https://github.com/SaadOsama10/ddpm-diffusion-mnist"><b>DDPM Diffusion from Scratch</b></a></h3>
+      <p>Denoising diffusion model with a time-conditioned U-Net (1.9M params) that turns pure noise into MNIST digits in 1,000 steps. Reproducible seeds, resumable checkpoints, trained weights included</p>
+      <img src="https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=7aa2f7" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/U--Net-1a1b27?style=flat-square" alt="U-Net" />
+      <img src="https://img.shields.io/badge/Generative%20AI-1a1b27?style=flat-square" alt="Generative AI" />
+      <br/><br/><a href="https://github.com/SaadOsama10/ddpm-diffusion-mnist"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
+      <a href="https://colab.research.google.com/github/SaadOsama10/ddpm-diffusion-mnist/blob/main/DDPM_MNIST.ipynb"><img src="https://img.shields.io/badge/Open_in_Colab-bb9af7?style=flat-square&logo=googlecolab&logoColor=1a1b27" alt="Open in Colab" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧥 <a href="https://github.com/SaadOsama10/dropout-cnn-fashion-mnist"><b>When Does Dropout Help a CNN?</b></a></h3>
+      <p>Controlled study of dropout rate and placement on Fashion-MNIST: 27 runs over 3 seeds show that light dropout before the dense layer helps, while dropout on conv layers causes underfitting</p>
+      <img src="https://img.shields.io/badge/Keras-1a1b27?style=flat-square&logo=keras&logoColor=7aa2f7" alt="Keras" />
+      <img src="https://img.shields.io/badge/TensorFlow-1a1b27?style=flat-square&logo=tensorflow&logoColor=7aa2f7" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/pandas-1a1b27?style=flat-square&logo=pandas&logoColor=7aa2f7" alt="pandas" />
+      <br/><br/><a href="https://github.com/SaadOsama10/dropout-cnn-fashion-mnist"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
+      <a href="https://colab.research.google.com/github/SaadOsama10/dropout-cnn-fashion-mnist/blob/main/Dropout_CNN_FashionMNIST.ipynb"><img src="https://img.shields.io/badge/Open_in_Colab-bb9af7?style=flat-square&logo=googlecolab&logoColor=1a1b27" alt="Open in Colab" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎓 <a href="https://github.com/SaadOsama10/morphui-student-portal"><b>MorphUI · Student Portal Redesign</b></a></h3>
+      <p>HCI redesign of the university student portal (OBS): 32 usability problems analysed, then a 20-screen EN/TR clickable prototype with full design traceability</p>
+      <img src="https://img.shields.io/badge/HTML5-1a1b27?style=flat-square&logo=html5&logoColor=7aa2f7" alt="HTML5" />
+      <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=7aa2f7" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/UX%20Design-1a1b27?style=flat-square" alt="UX Design" />
+      <br/><br/><a href="https://github.com/SaadOsama10/morphui-student-portal"><img src="https://img.shields.io/badge/View_Repo-7aa2f7?style=flat-square&logo=github&logoColor=1a1b27" alt="View Repo" /></a>
+      <a href="https://saadosama10.github.io/morphui-student-portal/"><img src="https://img.shields.io/badge/Live_Demo-bb9af7?style=flat-square&logo=html5&logoColor=1a1b27" alt="Live Demo" /></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cs,ts,js,html,css&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,dotnet,spring,supabase,postgres,mysql,sqlite&theme=dark" alt="Frameworks and databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,selenium,docker,aws,vercel,firebase,git,figma&theme=dark" alt="ML, tools and cloud" />
+</p>
 
 ---
 
