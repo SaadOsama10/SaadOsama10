@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/SaadOsama10">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineering+%40+FSMVU+%C2%B7+Istanbul;Shipping+a+live+e-commerce+store;A+game+that+teaches+kids+to+read+Arabic;AI+publishing+pipelines+for+12+sites;Porting+.NET+Framework+to+ASP.NET+Core+8;Diffusion+models+%26+CNNs+from+scratch;Building+ELENCHUS%3A+Socratic+AI+code+review" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineering+%40+FSMVU+%C2%B7+Istanbul;Shipping+a+live+e-commerce+store;A+game+with+Arabic+reading+lessons+for+kids;AI+publishing+pipelines+for+12+sites;Porting+.NET+Framework+to+ASP.NET+Core+8;Diffusion+models+%26+CNNs+from+scratch;Building+ELENCHUS%3A+Socratic+AI+code+review" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 - 🎓 4th-year **Software Engineering** student at **Fatih Sultan Mehmet Vakıf University**, Istanbul
 - 🛠️ I build **full-stack web apps, automation and AI pipelines, deep learning models, UX prototypes, desktop apps and games**
-- 🚀 Shipped: **[HATTAH](https://github.com/SaadOsama10/hattah-store)**, a live trilingual store for a real Istanbul business · **[MEM Publisher](https://github.com/SaadOsama10/mem-publisher)**, an AI news pipeline in production for 12 WordPress sites · **[Alif Ba Zombie](https://github.com/SaadOsama10/alif-ba-zombie)**, a game that teaches kids to read Arabic
+- 🚀 Shipped: **[HATTAH](https://github.com/SaadOsama10/hattah-store)**, a live trilingual store for a real Istanbul business · **[MEM Publisher](https://github.com/SaadOsama10/mem-publisher)**, an AI news pipeline in production for 12 WordPress sites · **[Alif Ba Zombie](https://github.com/SaadOsama10/alif-ba-zombie)**, a game with Arabic reading lessons between its levels
 - 🔭 Now building **ELENCHUS**, my graduation project: a multi-agent Socratic AI code-review platform for programming education
 - 🌍 Languages: Arabic · English · Turkish
 
@@ -61,8 +61,8 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://saadosama10.github.io/alif-ba-zombie/"><img src="https://raw.githubusercontent.com/SaadOsama10/alif-ba-zombie/main/docs/images/banner.png" alt="Alif Ba Zombie" width="100%" /></a>
-      <h3>🧟 <a href="https://github.com/SaadOsama10/alif-ba-zombie"><b>Alif Ba Zombie — Learn Arabic by Playing</b></a></h3>
-      <p>Educational lane-defense game: kids learn to read Arabic by defending a garden from zombies in pajamas. 90 levels, two-device multiplayer, a computer opponent, and lessons that adapt to the child. Works offline — <a href="https://saadosama10.github.io/alif-ba-zombie/">play it in the browser</a></p>
+      <h3>🧟 <a href="https://github.com/SaadOsama10/alif-ba-zombie"><b>Alif Ba Zombie — Play, Learn, Unlock</b></a></h3>
+      <p>Lane-defense game with Arabic reading lessons built in: between the levels, short lessons teach letters, words and numbers, and finishing them unlocks the next level, coins and cards. 90 levels, two-device multiplayer, a computer opponent, and lessons that adapt to the child. Works offline — <a href="https://saadosama10.github.io/alif-ba-zombie/">play it in the browser</a></p>
       <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=7aa2f7" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Phaser%204-1a1b27?style=flat-square" alt="Phaser 4" />
       <img src="https://img.shields.io/badge/PWA-1a1b27?style=flat-square&logo=pwa&logoColor=7aa2f7" alt="PWA" />
